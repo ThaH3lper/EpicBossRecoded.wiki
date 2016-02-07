@@ -19,7 +19,8 @@ How do I create a boss?
 1. To create a boss, go to your server's configuration area or FTP File Access. (Or wherever you config)
 2. Find the EpicBoss Bosses.yml and open it!
 3. The default code for *TestBoss* should look like this:
-*Bosses:
+
+* Bosses:
 *  TestBoss:
 *    Type: zombie
 *    Health: 500
@@ -38,9 +39,10 @@ How do I create a boss?
 *    Drops:
 *    - 264:0:20 1 $&2Diamonds_for_You!
 *    - 35:14:16 1
-*    - 276:0:1 1 KNOCKBACK:2,DAMAGE_ALL:5,FIRE_ASPECT:2 $&bPower_Sword`
+*    - 276:0:1 1 KNOCKBACK:2,DAMAGE_ALL:5,FIRE_ASPECT:2 $&bPower_Sword
 
 Want to create your own boss now? Here's an explanation of what that config is.
+
 * The main area:
 * TestBoss: #This is the bosses name!
 *    Type: zombie #This is the bosses mob type, of course
