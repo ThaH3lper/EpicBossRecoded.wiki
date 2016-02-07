@@ -49,7 +49,7 @@ Want to create your own boss now? Here's an explanation of what that config is.
     Damage: 5 #This is how much damage it does. This is helpful if you want to give players a challenge.
     Skills: #Skills - EpicBoss has been created with so many options! Bosses can have many skills and abilities.` 
 * This is the skills area, you can add commands, potion effects, boss messages, and abilities!
-`    Skills: 
+`Skills: 
     - throw 20:2 >0 0.15 #Throw the player
     - swarm pig:3 =300 1 #Swarm 3 pigs at 300 health, one time.
     - command say_Boss_has_300_hp! =300 1 #Tell the server the Boss has 300 hp at 300 health, once.
@@ -59,7 +59,7 @@ Want to create your own boss now? Here's an explanation of what that config is.
     - bossmsg 20:&4$boss_&2Ohhh_I_used_wrong_skill! =100 1 #Boss message, again
     - bossmsg 25:&3$player_killed_$boss =0 1 #This says the player killed a boss, when the boss is at 0 health. I recommend using this!
     - command say_Good_Job! =0 1 #To finish it off, a nice congratulations to whomever fought it.`
-* Last, the LOOT! Also known as drops.
+* Last, the LOOT! Also known as drops. I recommend using Codisimus's PhatLoot add-on for EpicBoss!
 `    Drops:
     - 264:0:20 1 $&2Diamonds_for_You! #This will drop diamonds named "Diamonds For You" from the boss!
     - 35:14:16 1 #This will drop 16 red wool from the boss! Make some carpet! :)
